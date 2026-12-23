@@ -5,7 +5,7 @@ anyio==4.15.1
 audioread==3.1.0
 basic-pitch==0.4.0
 bottle==0.13.4
-certifi==2026.7.22
+certifi==2026.10.18
 cffi==2.1.1
 charset-normalizer==3.5.1
 click==8.5.0
